@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panal de Abejas</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff8dc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(4, 150px);
+      gap: 20px;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    .hex {
+      width: 150px;
+      height: 130px;
+      background-color: #fdd835;
+      clip-path: polygon(
+        50% 0%, 100% 25%, 100% 75%, 
+        50% 100%, 0% 75%, 0% 25%
+      );
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      transition: transform 0.3s, background-color 0.3s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .hex:hover {
+      transform: scale(1.05);
+      background-color: #ffee58;
+    }
+
+    .hex a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      padding: 10px;
+      display: block;
+      width: 100%;
+      height: 100%;
+      line-height: 130px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="hex"><a href="ejercicio1.html">ejercicio 1</a></div>
+    <div class="hex"><a href="ejercicio2.html">ejercicio 2</a></div>
+    <div class="hex"><a href="ejercicio3.html">ejercicio 3</a></div>
+    <div class="hex"><a href="ejercicio4.html">ejercicio 4</a></div>
+    <div class="hex"><a href="ejercicio 5.html">ejercicio 5</a></div>
+    <div class="hex"><a href="ejercicio 6.html">ejercicio 6</a></div>
+    <div class="hex"><a href="ejercicio7(blackboard).html">ejercicio 7</a></div>
+    <div class="hex"><a href="ejercicio 8.html">ejercicio 8</a></div>
+    <div class="hex"><a href="ejercicio 9.html">ejercicio 9</a></div>
+    <div class="hex"><a href="ejercicio 10.html">ejercicio 10</a></div>
+    <div class="hex"><a href="ejercicio 11.html">ejercicio 11</a></div>
+    <div class="hex"><a href="sistema solar ejercicio 12/el sistema solar.html">ejercicio 12</a></div>
+    <div class="hex"><a href="ejercicio 13,14,15/ejercicio13.html">ejercicio 13</a></div>
+    <div class="hex"><a href="ejercicio 13,14,15/ejercicio 14.html">ejercicio 14</a></div>
+    <div class="hex"><a href="ejercicio 13,14,15/ejercicio 15.html">ejercicio 15</a></div>
+  </div>
+</body>
+</html>
